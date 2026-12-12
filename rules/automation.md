@@ -23,5 +23,8 @@ Interactive sessions keep the normal MAINTAIN rules.
 - PR body = current state / change / SEO impact / rollback (`git revert <merge sha>`).
 - After merge: fetch the live page(s) and confirm the change shipped.
 - Update `HANDOFF.md`: done / pending / decisions / next step.
-- OpenSEO credit cap: 50 credits per run.
+- OpenSEO credit cap (owner decision 2026-12-12):
+  - Balance ≥ 50 credits → spend up to 50 per run (rank tracking OK).
+  - Balance < 50 → cap = 0. Search Console data only (free). Tell Kit once, in that run's summary.
+  - Check balance with OpenSEO `whoami` at run start (uses no credits).
 - End with one push summary: merged / waiting on owner / nothing to do.
