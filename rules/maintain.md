@@ -3,6 +3,7 @@
 Also read: code-style.md if code touched.
 
 ## Safety
+- Exception: the weekly scheduled SEO run follows `rules/automation.md` instead of the confirm/commit rules below.
 - NEVER destructive action without confirm: delete, overwrite, DNS change, deploy.
 - Every change = show 3 things, then wait confirm:
   1. Current state

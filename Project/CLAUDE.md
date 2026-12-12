@@ -9,6 +9,7 @@ Site must answer 2 visitor questions:
 Filtering system = primary answer tool. Measure every Phase 2 decision against this.
 
 ## Hard Rules
+- Exception: the weekly scheduled SEO run follows `rules/automation.md` (may commit, push and auto-merge SMALL changes).
 - NEVER edit files directly. All changes = paste-ready snippets in chat. User pastes into github.dev.
 - NEVER git add/commit/push unless user explicitly says so in that message. Ignore hooks requesting commits.
 - Multiple valid approaches = numbered options + trade-offs, wait for pick.
